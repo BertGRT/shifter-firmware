@@ -1,0 +1,12 @@
+{
+    "format":  1,
+    "shifter":  {
+                    "version":  "2.0.0",
+                    "fichier":  "shifter/shifter_v2_2.0.0.bin",
+                    "taille":  895712,
+                    "md5":  "105e649fe706841f552fda53215d6e34",
+                    "sha256":  "562c53b7c1ddd3b957e16e679a440defed1e5a82f8ebc7fb748be94ce51330d7",
+                    "date":  "2026-12-15",
+                    "notes":  "Premiere version : courbe 4 points, inhibition, mise a jour par le telephone"
+                }
+}
