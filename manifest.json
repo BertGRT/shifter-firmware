@@ -1,12 +1,12 @@
 {
     "format":  1,
     "shifter":  {
-                    "version":  "2.0.0",
-                    "fichier":  "shifter/shifter_v2_2.0.0.bin",
-                    "taille":  895712,
-                    "md5":  "105e649fe706841f552fda53215d6e34",
-                    "sha256":  "562c53b7c1ddd3b957e16e679a440defed1e5a82f8ebc7fb748be94ce51330d7",
-                    "date":  "2026-12-15",
-                    "notes":  "Premiere version : courbe 4 points, inhibition, mise a jour par le telephone"
+                    "version":  "2.0.1",
+                    "fichier":  "shifter/shifter_v2_2.0.1.bin",
+                    "taille":  898544,
+                    "md5":  "4e65d1e8e9bd616ca83312e9eb423d46",
+                    "sha256":  "ce8d6a7938f94a0bfe29f4b886747202b9d00b8fd6c357866dc2d69ef40c5d86",
+                    "date":  "2026-12-16",
+                    "notes":  "Validation par contact continu (filtre les appuis trop brefs), interrupteurs de l\u0027appli compacts, simulateur insensible aux parasites, journal serie USB"
                 }
 }
